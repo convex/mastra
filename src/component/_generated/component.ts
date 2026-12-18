@@ -437,15 +437,7 @@ export type ComponentApi<Name extends string | undefined = string | undefined> =
           "internal",
           {
             dimensions:
-              | 128
-              | 256
-              | 512
-              | 768
-              | 1024
-              | 1536
-              | 2048
-              | 3072
-              | 4096;
+              128 | 256 | 512 | 768 | 1024 | 1536 | 2048 | 3072 | 4096;
             indexName: string;
           },
           null,
